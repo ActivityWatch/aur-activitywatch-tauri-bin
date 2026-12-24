@@ -4,7 +4,7 @@
 # PRs welcome at: https://github.com/ActivityWatch/aur-activitywatch-tauri-bin
 
 pkgname=activitywatch-tauri-bin
-pkgver='0.14.3'
+pkgver='0.14.5'
 pkgrel=1
 pkgdesc="Track how you spend time on your computer. Simple, extensible, no third parties. (Tauri build)"
 arch=('x86_64')
@@ -21,7 +21,7 @@ depends=(
 )
 options=('!strip' '!debug')
 source=("https://github.com/ActivityWatch/activitywatch/releases/download/v${pkgver}/activitywatch-tauri-v${pkgver}-linux-x86_64.zip")
-sha256sums=('9891ec6dbdbbf4bcab5ba554e588c28a3aee2071b2df408f590cb0eccf61fcca')
+sha256sums=('292826a15f171406eb3c2e8fddcb57d6277667ac1ca8652ccceac2d2f30a2756')
 
 package() {
     # aw-tauri itself ships as a .deb inside the zip: /usr/bin/aw-tauri,
