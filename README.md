@@ -37,6 +37,7 @@ make package  # updates the checksum and .SRCINFO, then builds
 git clone ssh://aur@aur.archlinux.org/activitywatch-tauri-bin.git aur
 cp PKGBUILD .SRCINFO aur/
 cd aur
-git commit -am "Update to <version>"
+git add PKGBUILD .SRCINFO
+git commit -m "Update to <version>"
 git push
 ```
